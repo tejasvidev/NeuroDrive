@@ -1,0 +1,10 @@
+# Virtual environments
+venv/
+venv310/
+
+# IDE files
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
